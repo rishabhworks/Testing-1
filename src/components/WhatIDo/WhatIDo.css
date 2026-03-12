@@ -1,0 +1,182 @@
+.whatIDO {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  padding: 80px 0 100px;
+  align-items: flex-start;
+}
+
+.what-title-box {
+  flex-shrink: 0;
+}
+
+.what-heading {
+  font-size: clamp(3rem, 7vw, 7rem);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  color: #eae5ec;
+}
+
+.what-hat,
+.what-do {
+  color: var(--accent);
+  font-weight: 300;
+}
+
+.what-content-box {
+  flex: 1;
+  min-width: 0;
+}
+
+.what-box-in {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.what-border2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.what-content {
+  position: relative;
+  padding: 0;
+  transition: background 0.3s ease;
+}
+
+.what-border1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.what-corner {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 12px;
+  height: 12px;
+  border-top: 1.5px solid rgba(194, 164, 255, 0.4);
+  border-right: 1.5px solid rgba(194, 164, 255, 0.4);
+}
+
+.what-content-in {
+  padding: 28px 24px 28px 28px;
+}
+
+.what-content h3 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+  color: #eae5ec;
+}
+
+.what-content h4 {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--accent);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.what-content p {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.65;
+  margin-bottom: 16px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+  opacity: 0;
+}
+
+.what-content h5 {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+  opacity: 0;
+}
+
+.what-content-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+  opacity: 0;
+}
+
+.what-tags {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  border: 1px solid rgba(194, 164, 255, 0.25);
+  border-radius: 50px;
+  padding: 3px 10px;
+  background: rgba(194, 164, 255, 0.05);
+}
+
+.what-arrow {
+  margin-top: 14px;
+  font-size: 1.2rem;
+  color: var(--accent);
+  transition: transform 0.3s;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+}
+
+/* Hover reveal on desktop */
+@media (hover: hover) {
+  .what-noTouch:hover p,
+  .what-noTouch:hover h5,
+  .what-noTouch:hover .what-content-flex,
+  .what-noTouch:hover .what-arrow {
+    max-height: 300px;
+    opacity: 1;
+  }
+  .what-noTouch:hover {
+    background: rgba(194, 164, 255, 0.04);
+  }
+}
+
+/* Touch: toggle active */
+.what-content-active p,
+.what-content-active h5,
+.what-content-active .what-content-flex,
+.what-content-active .what-arrow {
+  max-height: 300px;
+  opacity: 1;
+}
+
+.what-content-active {
+  background: rgba(194, 164, 255, 0.04);
+}
+
+.what-sibling {
+  opacity: 0.5;
+}
+
+@media (max-width: 900px) {
+  .whatIDO { flex-direction: column; gap: 24px; }
+}

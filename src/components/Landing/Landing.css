@@ -1,0 +1,93 @@
+.landing-section {
+  position: relative;
+  width: 100%;
+  height: var(--vh);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.landing-container {
+  position: relative;
+  z-index: 2;
+  padding: 0 40px;
+}
+
+.landing-intro {
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-hello {
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--accent);
+  margin-bottom: 8px;
+  letter-spacing: 0.02em;
+}
+
+.landing-name {
+  font-size: clamp(3rem, 6vw, 9rem);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-name .split-line {
+  overflow: hidden;
+  display: block;
+}
+
+.landing-bottom {
+  position: absolute;
+  bottom: 80px;
+  right: 40px;
+  left: auto;
+  z-index: 2;
+  text-align: right;
+}
+
+.role-label {
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.role-stacked {
+  position: relative;
+  display: inline-block;
+  height: 3.2rem;
+}
+
+.role-back,
+.role-front {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  display: block;
+  position: absolute;
+  right: 0;
+  top: 0;
+  white-space: nowrap;
+}
+
+.role-back {
+  color: rgba(194, 164, 255, 0.3);
+  transform: translateY(-6px);
+}
+
+.role-front {
+  color: #fff;
+  transform: translateY(4px);
+}
+
+@media (max-width: 768px) {
+  .landing-container { padding: 0 20px; }
+  .landing-bottom { right: 20px; left: auto; bottom: 60px; }
+}

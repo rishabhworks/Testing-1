@@ -1,0 +1,29 @@
+.about-section {
+  padding: 120px 0 80px;
+}
+
+.about-me {
+  max-width: 700px;
+}
+
+.about-me h3.title {
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 24px;
+}
+
+.about-me .para {
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  font-weight: 300;
+  line-height: 1.65;
+  color: #eae5ec;
+  margin-bottom: 20px;
+}
+
+.about-stack-line {
+  font-size: 0.9rem;
+  color: var(--muted);
+}

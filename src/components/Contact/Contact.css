@@ -1,0 +1,99 @@
+.contact-section {
+  padding: 100px 0 160px;
+}
+
+.contact-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.contact-heading {
+  font-size: clamp(2.5rem, 6vw, 6rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 64px;
+  line-height: 1.05;
+}
+
+.contact-flex {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.contact-box {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-box h4 {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+.contact-box h4:first-child {
+  margin-top: 0;
+}
+
+.contact-box p,
+.contact-box a {
+  font-size: 0.95rem;
+  color: #eae5ec;
+  transition: color 0.2s;
+}
+
+.contact-box a:hover {
+  color: var(--accent);
+}
+
+.contact-social {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #eae5ec;
+  transition: color 0.2s, gap 0.2s;
+}
+
+.contact-social:hover {
+  color: var(--accent);
+  gap: 10px;
+}
+
+.contact-credit h2 {
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  font-weight: 400;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.contact-credit h5 {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-weight: 400;
+  margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+  .contact-flex { flex-direction: column; }
+}
