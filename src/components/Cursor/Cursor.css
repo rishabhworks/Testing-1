@@ -6,11 +6,11 @@
   position: fixed;
   top: 0;
   left: 0;
-  transform: translate(-50%, -50%);
   pointer-events: none;
   z-index: 99999;
-  transition: width 0.2s ease, height 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
-  mix-blend-mode: difference;
+  will-change: transform;
+  transform: translate3d(0, 0, 0) translate(-50%, -50%);
+  transition: width 0.18s ease, height 0.18s ease, border-color 0.18s ease, opacity 0.18s ease;
 }
 
 .cursor-dot {
@@ -21,9 +21,10 @@
   position: fixed;
   top: 0;
   left: 0;
-  transform: translate(-50%, -50%);
   pointer-events: none;
   z-index: 99999;
+  will-change: transform;
+  transform: translate3d(0, 0, 0) translate(-50%, -50%);
 }
 
 .cursor-main.cursor-disable {
@@ -41,5 +42,7 @@
 
 @media (max-width: 768px) {
   .cursor-main,
-  .cursor-dot { display: none; }
+  .cursor-dot {
+    display: none;
+  }
 }

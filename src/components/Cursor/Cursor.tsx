@@ -10,35 +10,36 @@ const Cursor = () => {
     const dot = dotRef.current
     if (!cursor || !dot) return
 
-    let mouseX = 0, mouseY = 0
-    let cursorX = 0, cursorY = 0
+    let mouseX = 0
+    let mouseY = 0
+    let cursorX = 0
+    let cursorY = 0
     let raf: number
 
     const onMouseMove = (e: MouseEvent) => {
       mouseX = e.clientX
       mouseY = e.clientY
-      dot.style.left = mouseX + 'px'
-      dot.style.top = mouseY + 'px'
+      dot.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%)`
     }
 
     const animate = () => {
-      cursorX += (mouseX - cursorX) * 0.12
-      cursorY += (mouseY - cursorY) * 0.12
-      cursor.style.left = cursorX + 'px'
-      cursor.style.top = cursorY + 'px'
+      cursorX += (mouseX - cursorX) * 0.22
+      cursorY += (mouseY - cursorY) * 0.22
+
+      cursor.style.transform = `translate3d(${cursorX}px, ${cursorY}px, 0) translate(-50%, -50%)`
       raf = requestAnimationFrame(animate)
     }
 
-    animate()
+    raf = requestAnimationFrame(animate)
     document.addEventListener('mousemove', onMouseMove)
 
-    // data-cursor="disable" → small dot style
     const handleEnter = (e: Event) => {
       const target = e.currentTarget as HTMLElement
       const type = target.getAttribute('data-cursor')
       if (type === 'disable') cursor.classList.add('cursor-disable')
       if (type === 'icons') cursor.classList.add('cursor-icons')
     }
+
     const handleLeave = (e: Event) => {
       const target = e.currentTarget as HTMLElement
       const type = target.getAttribute('data-cursor')
@@ -47,7 +48,7 @@ const Cursor = () => {
     }
 
     const targets = document.querySelectorAll('[data-cursor]')
-    targets.forEach(el => {
+    targets.forEach((el) => {
       el.addEventListener('mouseenter', handleEnter)
       el.addEventListener('mouseleave', handleLeave)
     })
@@ -55,7 +56,7 @@ const Cursor = () => {
     return () => {
       cancelAnimationFrame(raf)
       document.removeEventListener('mousemove', onMouseMove)
-      targets.forEach(el => {
+      targets.forEach((el) => {
         el.removeEventListener('mouseenter', handleEnter)
         el.removeEventListener('mouseleave', handleLeave)
       })
