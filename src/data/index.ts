@@ -1,6 +1,16 @@
 export const projects = [
   {
     num: '01',
+    title: 'WiseWorks',
+    category: 'Hackathon Project',
+    tools: 'React, Vite, FastAPI, SQLite, Gemini, ElevenLabs',
+    description:
+      'Built a voice-first GenAI agent at GenAI Genesis 2026 (University of Toronto) using Gemini foundation models with a RAG and vector-database pipeline. Integrated NLP and TTS services to solve a real-world problem under a 36-hour deadline.',
+    github: 'https://github.com/rishabhworks/GenAiGenesis',
+    live: '',
+  },
+  {
+    num: '02',
     title: 'Skeleton',
     category: 'Full-Stack Automation Tool',
     tools: 'React, Node.js, JavaScript',
@@ -10,7 +20,17 @@ export const projects = [
     live: '',
   },
   {
-    num: '02',
+    num: '03',
+    title: 'Heart Disease Risk Prediction',
+    category: 'Machine Learning',
+    tools: 'Python, scikit-learn, Pandas',
+    description:
+      'Designed, trained, and evaluated Decision Tree and SVM classifiers on UCI clinical data, achieving 82% accuracy. Built an end-to-end data pipeline covering cleaning, imputation, feature engineering, and scaling. Evaluated models using precision, recall, F1, and confusion matrices to assess clinical trade-offs.',
+    github: 'https://github.com/rishabhworks/Heart-Disease-Risk-Prediction',
+    live: '',
+  },
+  {
+    num: '04',
     title: 'FinFlare Tax Calculator',
     category: 'Web Application',
     tools: 'React, JavaScript, Node.js',
@@ -18,26 +38,6 @@ export const projects = [
       'Developed a web-based tax calculation tool with dynamic inputs and structured logic. Implemented validation rules to ensure calculation accuracy for non-technical users.',
     github: 'https://github.com/rishabhworks/Finflare-FrontEnd-React',
     live: 'https://finflare-front-end-react.vercel.app/',
-  },
-  {
-    num: '03',
-    title: 'FinanceGPT',
-    category: 'AI-Powered Finance Tool',
-    tools: 'Python, AI/ML, Backend',
-    description:
-      'An AI-powered finance tool built with Python for intelligent financial analysis and insights. Integrates LLM capabilities for natural language financial queries.',
-    github: 'https://github.com/rishabhworks/FinanceGPT',
-    live: '',
-  },
-  {
-    num: '04',
-    title: 'Task Management System',
-    category: 'Backend Application',
-    tools: 'C#, .NET, SQL Server',
-    description:
-      'A robust task management system built with C# and .NET, featuring full CRUD operations, identity management, and relational data persistence.',
-    github: 'https://github.com/rishabhworks/TaskManagement',
-    live: '',
   },
 ]
 
@@ -52,13 +52,13 @@ export const experience = [
       'Conducted structured data analysis to evaluate impact metrics and guide strategic decision-making. Developed SQL-driven reporting systems to track KPIs and measure program effectiveness.',
   },
   {
-    role: 'Relationship Manager',
-    company: 'The UPS Store',
+    role: 'Program Coordinator',
+    company: 'UCMAS | Obotz',
     location: 'Oakville, ON',
-    year: '2025',
+    year: '2024-2025',
     tag: 'PART-TIME',
     description:
-      'Interpreted transactional data to identify service trends and support operational improvements. Communicated analytical insights clearly to non-technical clients and internal teams.',
+      'Taught technical fundamentals with strong math, problem-solving, and a curiosity for learning.',
   },
   {
     role: 'Data Analytics Intern',
@@ -98,7 +98,14 @@ export const whatIDo = [
     subtitle: 'Mining & Reporting',
     description:
       'Transforming raw data into actionable insights through statistical analysis, KPI dashboards, and advanced reporting systems.',
-    tags: ['Python', 'SQL', 'Excel', 'Power BI', 'MongoDB', 'Cassandra', 'ETL', 'Data Mining'],
+    tags: ['Python', 'SQL', 'Power BI', 'Excel', 'MongoDB', 'Cassandra', 'ETL', 'Data Mining'],
+  },
+  {
+    title: 'AI & MACHINE LEARNING',
+    subtitle: 'Models & GenAI',
+    description:
+      'Building and evaluating ML models and GenAI applications, from classification pipelines to voice-first agents with RAG and vector search.',
+    tags: ['scikit-learn', 'Pandas', 'RAG', 'Vector DBs', 'LLMs', 'NLP', 'Gemini', 'FastAPI'],
   },
   {
     title: 'BACKEND DEV',
