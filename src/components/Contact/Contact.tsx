@@ -54,7 +54,7 @@ const Contact = () => {
               </a>
             </p>
             <h4>Location</h4>
-            <p>Oakville, ON · Canada</p>
+            <p>Mississauga, ON · Canada</p>
           </div>
 
           <div className="contact-box">

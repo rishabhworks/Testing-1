@@ -60,7 +60,7 @@ const About = () => {
           But I also have a knack for making things work, whether it's debugging code or fixing my friend's Wi-Fi.
         </p>
         <p className="about-stack-line">
-          Based in <span className="accent">Oakville, ON</span> · Open to internships & co-ops
+          Based in <span className="accent">Mississauga, ON</span> · Open to internships & co-ops
         </p>
       </div>
     </div>
